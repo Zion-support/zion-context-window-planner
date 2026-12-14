@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Répartir la fenêtre de contexte | Zion Tech Group</title>
+<meta name="description" content="Répartissez les jetons entre consignes, références, conversation, outils et réponse.">
+<link rel="canonical" href="https://ziontechgroup.com/zion-context-window-planner/fr/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/zion-context-window-planner/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/zion-context-window-planner/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/zion-context-window-planner/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/zion-context-window-planner/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/zion-context-window-planner/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/zion-context-window-planner/">
+<link rel="stylesheet" href="/zion-context-window-planner/planner.css">
+<script defer src="/zion-context-window-planner/planner.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header><div class="wrap top"><a class="brand" href="/fr/">Zion Tech Group</a>
+<nav aria-label="Annuaire du réseau"><a href="/zion-app-network/projects-fr.html#p-zion-context-window-planner">Trouver une application par tâche</a>
+<a href="/fr/discovery/#dq">Discovery gratuit</a></nav></div>
+<nav class="wrap languages" aria-label="Langue"><a href="/zion-context-window-planner/" lang="en" hreflang="en">English</a><a href="/zion-context-window-planner/pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/zion-context-window-planner/es/" lang="es" hreflang="es">Español</a><a href="/zion-context-window-planner/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="/zion-context-window-planner/de/" lang="de" hreflang="de">Deutsch</a></nav></header>
+<main id="main" class="wrap" tabindex="-1">
+<p class="eyebrow">Planification informatique</p><h1>Répartir la fenêtre de contexte</h1><p class="lead">Répartissez les jetons entre consignes, références, conversation, outils et réponse.</p>
+<div class="desk">
+<form hidden novalidate data-tool="context" data-text="{&quot;messages&quot;: [&quot;Jetons libres&quot;, &quot;Jetons en trop&quot;, &quot;Éliminez les références en double ou réduisez l’historique avant de limiter la réponse.&quot;], &quot;label&quot;: &quot;Jetons alloués&quot;, &quot;error&quot;: &quot;Vérifiez le champ en surbrillance et les limites indiquées.&quot;, &quot;points&quot;: &quot;points&quot;}">
+<div class="inputs"><label><span>Fenêtre (jetons)</span><input id="v0" type="number" required step="1" min="1" max="1000000000" value="32000" inputmode="numeric"><small>1 – 1000000000</small></label>
+<label><span>Consignes</span><input id="v1" type="number" required step="1" min="0" max="1000000000" value="2000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Contenu récupéré (RAG)</span><input id="v2" type="number" required step="1" min="0" max="1000000000" value="8000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Historique</span><input id="v3" type="number" required step="1" min="0" max="1000000000" value="6000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Résultats des outils</span><input id="v4" type="number" required step="1" min="0" max="1000000000" value="4000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Réserve pour la réponse</span><input id="v5" type="number" required step="1" min="0" max="1000000000" value="4000" inputmode="numeric"><small>0 – 1000000000</small></label></div>
+<div class="actions"><button type="submit">Calculer</button>
+<button id="demo" type="button">Essayer l’exemple</button>
+<button type="reset">Réinitialiser</button></div>
+<p class="error" role="alert"></p>
+<section id="result" tabindex="-1" aria-label="Résultat" aria-live="polite" aria-atomic="true"></section>
+<small>Les données restent dans cet onglet. L’exemple utilise des valeurs fictives.</small></form>
+<noscript>Activez JavaScript pour calculer. L’exemple reste lisible ci-dessous.</noscript>
+<aside id="task-example"><h2>Exemple pratique</h2><p>Avec 24 000 jetons alloués, une fenêtre de 32 000 en laisse 8 000 libres. Avec 16 000, il en manquerait 8 000.</p>
+<h2>Mode de calcul</h2><p>Indiquez la limite de votre environnement. Les cinq postes incluent la réponse. Vérifiez le décompte avec le logiciel de segmentation du modèle.</p></aside></div>
+<section class="more"><h2>Outils associés</h2><nav><a href="/ai-infrastructure-monitor/fr/">Évaluer un pic de processeur <span aria-hidden="true">→</span></a><a href="/sla-forecast-guardian/fr/">Vérifier le délai d’un ticket <span aria-hidden="true">→</span></a><a href="/ai-capacity-planner/fr/">Planifier la capacité informatique <span aria-hidden="true">→</span></a><a href="/managed-it-health-check/fr/">Évaluer le support informatique <span aria-hidden="true">→</span></a><a href="/website-carbon-estimator/fr/">Estimer les émissions d’une page <span aria-hidden="true">→</span></a></nav></section>
+</main>
+<footer class="wrap"><a href="/zion-app-network/projects-fr.html#p-zion-context-window-planner">Trouver une application par tâche</a>
+<a href="https://github.com/Zion-support/zion-context-window-planner" hreflang="en">Voir le code source</a></footer>
+</body></html>
