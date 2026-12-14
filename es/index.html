@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planifica la ventana de contexto | Zion Tech Group</title>
+<meta name="description" content="Reparte el límite de tokens entre instrucciones, referencias, conversación, herramientas y respuesta.">
+<link rel="canonical" href="https://ziontechgroup.com/zion-context-window-planner/es/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/zion-context-window-planner/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/zion-context-window-planner/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/zion-context-window-planner/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/zion-context-window-planner/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/zion-context-window-planner/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/zion-context-window-planner/">
+<link rel="stylesheet" href="/zion-context-window-planner/planner.css">
+<script defer src="/zion-context-window-planner/planner.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header><div class="wrap top"><a class="brand" href="/es/">Zion Tech Group</a>
+<nav aria-label="Directorio de la red"><a href="/zion-app-network/projects-es.html#p-zion-context-window-planner">Encuentra una aplicación por tarea</a>
+<a href="/es/discovery/#dq">Discovery gratuito</a></nav></div>
+<nav class="wrap languages" aria-label="Idioma"><a href="/zion-context-window-planner/" lang="en" hreflang="en">English</a><a href="/zion-context-window-planner/pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/zion-context-window-planner/es/" lang="es" hreflang="es" aria-current="page">Español</a><a href="/zion-context-window-planner/fr/" lang="fr" hreflang="fr">Français</a><a href="/zion-context-window-planner/de/" lang="de" hreflang="de">Deutsch</a></nav></header>
+<main id="main" class="wrap" tabindex="-1">
+<p class="eyebrow">Planificación de TI</p><h1>Planifica la ventana de contexto</h1><p class="lead">Reparte el límite de tokens entre instrucciones, referencias, conversación, herramientas y respuesta.</p>
+<div class="desk">
+<form hidden novalidate data-tool="context" data-text="{&quot;messages&quot;: [&quot;Tokens libres&quot;, &quot;Tokens de exceso&quot;, &quot;Elimina referencias repetidas o parte del historial antes de reducir la reserva para la respuesta.&quot;], &quot;label&quot;: &quot;Tokens asignados&quot;, &quot;error&quot;: &quot;Revisa el campo destacado y sus límites.&quot;, &quot;points&quot;: &quot;puntos&quot;}">
+<div class="inputs"><label><span>Ventana (tokens)</span><input id="v0" type="number" required step="1" min="1" max="1000000000" value="32000" inputmode="numeric"><small>1 – 1000000000</small></label>
+<label><span>Instrucciones</span><input id="v1" type="number" required step="1" min="0" max="1000000000" value="2000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Contenido recuperado (RAG)</span><input id="v2" type="number" required step="1" min="0" max="1000000000" value="8000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Historial</span><input id="v3" type="number" required step="1" min="0" max="1000000000" value="6000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Salidas de herramientas</span><input id="v4" type="number" required step="1" min="0" max="1000000000" value="4000" inputmode="numeric"><small>0 – 1000000000</small></label>
+<label><span>Reserva para respuesta</span><input id="v5" type="number" required step="1" min="0" max="1000000000" value="4000" inputmode="numeric"><small>0 – 1000000000</small></label></div>
+<div class="actions"><button type="submit">Calcular</button>
+<button id="demo" type="button">Usar el ejemplo</button>
+<button type="reset">Restablecer</button></div>
+<p class="error" role="alert"></p>
+<section id="result" tabindex="-1" aria-label="Resultado" aria-live="polite" aria-atomic="true"></section>
+<small>Los datos se quedan en esta pestaña. El ejemplo usa datos ficticios.</small></form>
+<noscript>Activa JavaScript para calcular. Puedes leer el ejemplo a continuación.</noscript>
+<aside id="task-example"><h2>Ejemplo práctico</h2><p>Con 24.000 tokens asignados, una ventana de 32.000 deja 8.000 libres. En una de 16.000 faltarían 8.000.</p>
+<h2>Cómo funciona</h2><p>Usa el límite de tu entorno. Sumamos las cinco partidas, incluida la respuesta. Comprueba el recuento con el tokenizador de tu modelo.</p></aside></div>
+<section class="more"><h2>Herramientas relacionadas</h2><nav><a href="/ai-infrastructure-monitor/es/">Evalúa un pico de CPU <span aria-hidden="true">→</span></a><a href="/sla-forecast-guardian/es/">Comprueba el plazo de un ticket <span aria-hidden="true">→</span></a><a href="/ai-capacity-planner/es/">Planifica el crecimiento de la infraestructura <span aria-hidden="true">→</span></a><a href="/managed-it-health-check/es/">Evalúa el soporte de TI <span aria-hidden="true">→</span></a><a href="/website-carbon-estimator/es/">Estima las emisiones de una página <span aria-hidden="true">→</span></a></nav></section>
+</main>
+<footer class="wrap"><a href="/zion-app-network/projects-es.html#p-zion-context-window-planner">Encuentra una aplicación por tarea</a>
+<a href="https://github.com/Zion-support/zion-context-window-planner" hreflang="en">Ver código fuente</a></footer>
+</body></html>
